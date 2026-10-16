@@ -1,7 +1,5 @@
 # Fraud Detection
-
-## Overview
-
+<!-- ## Overview -->
 This project aims to detect fraudulent credit card transactions by analyzing transaction data and applying machine learning techniques to identify, visualize, and predict fraudulent patterns. The project focuses on handling the highly imbalanced nature of financial data—where fraudulent transactions are rare compared to legitimate ones—using advanced techniques to enhance detection accuracy.
 
 ## Core Project Components
